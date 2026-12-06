@@ -18,12 +18,12 @@
 }
 
 :root[data-theme="dark"] {
-    --bg-color: #1a1b1e;
-    --text-color: #e5e7eb;
-    --secondary-text: #9ca3af;
-    --accent-color: #88c0d0;
-    --card-bg: #25262b;
-    --border-color: #2c2e33;
+    --bg-color: #fdfcfb;
+    --text-color: #1a1a1a;
+    --secondary-text: #888;
+    --accent-color: #5e81ac;
+    --card-bg: #ffffff;
+    --border-color: #f0f0f0;
 }
 
 body {
